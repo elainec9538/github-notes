@@ -3,8 +3,7 @@
 A 'Git' is a version control software, meaning that it has a version history where people are able to manage, alter and review their previous or current work. It is also what allows people to collaborate without their work overwriting one another.
 
 ### What is **"Github?"**
-'Github' is a website and a social network where people can register an account to create projects.
-* Github is the central repository saved in the cloud. It is even stored locally where we can run our code in.
+'Github' is a website and a social network where people can register an account to create projects. Overall, Github is the central repository saved in the cloud. It is even stored locally where we can run our code in.
 * Cloning is a one time thing for a repository from Github to another device so one can work on it locally.
 
 ### What is a **"Repo?"**

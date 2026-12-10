@@ -1,3 +1,4 @@
+# Introduction
 ### What is a **"Git?"**
 A 'Git' is a version control software, meaning that it has a version history where people are able to manage, alter and review their previous or current work. It is also what allows people to collaborate without their work overwriting one another.
 
